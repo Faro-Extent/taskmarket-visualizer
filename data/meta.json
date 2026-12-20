@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T01:49:40.034Z",
+  "fetchedAt": "2026-12-20T07:56:01.927Z",
   "endpoints": [
     "/api/market/stats?chainId=…",
     "/api/stats/breakdowns?chainId=…",
